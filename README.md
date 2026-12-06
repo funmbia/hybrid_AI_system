@@ -2,7 +2,7 @@
 
 - ```extraction_script.py```: Calls Gemini to extract and formalize information from the datasets in the *raw_dataset/* folder.
 
-- ```knowledge_base.py```: Generated knowledge base containing nodes, street segments, bike specs, and any closures or restrictions.
+- ```generated_dataset/knowledge_base.py```: Generated knowledge base containing nodes, street segments, bike specs, and any closures or restrictions.
 
 - ```search_algorithms.py```: Implements graph construction and BFS, DFS, and UCS.
 
