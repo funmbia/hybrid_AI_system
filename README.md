@@ -14,7 +14,7 @@
 *Skip to #4 if using the already generated knowledge base.*   
 
 1. Ensure that the required datasets are in ```raw_dataset/```
-- NYC_Centerline.csv
+- NYC_Centerline.csv (download at https://data.cityofnewyork.us/City-Government/Centerline/inkn-q76z/about_data)
 - nyc_dot_traffic_advisories.txt
 - radcity_5_plus_manual.pdf
 
