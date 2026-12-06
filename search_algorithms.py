@@ -82,7 +82,7 @@ def main():
     args = p.parse_args()
     # example command: python search_algorithms.py             # ^^ uses N47 as start and N10 as destination node
     # example command: python search_algorithms.py N50         # ^^ uses N50 as start and default (N10) destination node
-    # example command: python search_algorithms.py N47 N50     # ^^ uses default (N47) start node and N40 as destination
+    # example command: python search_algorithms.py N47 N50     # ^^ uses default (N47) start node and N50 as destination
 
     blocked, restricted = restriction_sets(RESTRICTIONS)
     if args.hub not in NODES or args.destination not in NODES:
